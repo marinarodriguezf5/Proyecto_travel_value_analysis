@@ -100,11 +100,12 @@ abarca hospedaje, comida y el ingreso a alguna atracción.
 Este grafico horizontal se escoge debido a que parte de nuestro objetivo con este ejercicio es orientar a los turistas sobre que destino o ciudad le podria demandar una inversión superior a la hora de planificar sus vacaciones, dada la facilidad que ofrece de comparar los datos nos parece acorde a la información.
 
 **¿Qué observamos?**
-<img width="843" height="397" alt="image" src="https://github.com/user-attachments/assets/fccd89cb-8443-4528-bd09-e33e20fd33f9" />
 
 Se observa que las 10 ciudades mas costosas de Europa son: Zurich, Ginebra, Londres, Oslo, Paris, Copenhague, Reikiavik, Venecia, Amsterdam y Estocolmo.
 Como dato curioso encontramos que aunque las ciudades mas costosas de visitar son reconocidas popularmente, sin embargo Reikiavik no
 se encontraba en el radar y registra en nuestros datos como la séptima mas costosa por encima de Venecia y Amsterdan
+
+<img width="843" height="397" alt="image" src="https://github.com/user-attachments/assets/fccd89cb-8443-4528-bd09-e33e20fd33f9" />
 
 ### Gráfico 2 — Matplotlib: Comparacion diez paises mas econimicos para visitar
 
@@ -117,11 +118,12 @@ Las ciudades aparecen ordenadas de menor a mayor coste, permitiendo identificar 
 Su formato horizontal facilita la lectura de los nombres de las ciudades y la comparación de los costes, permitiendo observar que Sarajevo es el destino más económico, mientras que Zagreb presenta el coste más elevado dentro de esta selección, comparando sus costes medios durante los cuatro años analizados
 
 **¿Qué observamos?**
-<img width="842" height="372" alt="image" src="https://github.com/user-attachments/assets/325266dc-8eb8-49c8-a205-8966e881e74a" />
 
 Observamos que las ciudades más económicas para visitar se concentran principalmente en Europa Central, Oriental y los Balcanes. Sarajevo presenta el coste medio más bajo, seguida de Sofía y Bucarest. Por el contrario, Zagreb, Estambul y Varsovia muestran costes relativamente superiores dentro de este grupo.
 
 Esto indica que los destinos de Europa Central y Oriental pueden ofrecer alternativas turísticas más económicas en comparación con otras regiones mas populares de Europa.
+
+<img width="842" height="372" alt="image" src="https://github.com/user-attachments/assets/325266dc-8eb8-49c8-a205-8966e881e74a" />
 
 ### Gráfico 3 — ¿Los países que reciben más visitantes internacionales también generan un mayor gasto turístico?
 
@@ -179,20 +181,21 @@ Queremos identificar:
 
 **Conclusión del análisis:**
 
-[Completar una vez finalizado el análisis exploratorio y la interpretación de los gráficos.]
+El análisis revela una gran brecha turística entre Europa del Este y Oeste, las 10 ciudades más costosas se concentran en Europa Occidental y Nórdica (lideradas por Suiza, Reino Unido y Escandinavia y las 10 más económicas se ubican en Europa Central y Oriental.
+
+Aunque el Data set no indica la oferta turística de estas ciudades podemos afirmar que la Europa Occidental se destaca por los grandes iconos mundiales (París: Torre Eiffel, Londres: Big Ben, Venecia: góndolas, Ámsterdam: canales y molinos), el turismo financiero, urbano de lujo (Zúrich, Ginebra) y el turismo de naturaleza exclusiva (Reikiavik, Oslo), mientras que en la Europa Central y Oriental se destaca el patrimonio histórico y arquitectónico a bajo costo (Budapest, Cracovia, Estambul, Sarajevo, Belgrado), turismo cultural emergente y gastronomía asequible. Así que con las variables que manejamos los destinos de Europa Central y Oriental ofrecen mas por menos!
 
 ---
 
 
 ## 📖 Nuestra historia en una frase
 
-**«No se trata de viajar al destino más barato, sino de descubrir dónde podemos disfrutar más experiencias gastando menos dinero».**
-
+**«No se trata de viajar al destino más barato, costoso o de moda, sino de planificar segun nuestros gustos y preferencias buscando dónde podemos disfrutar estas experiencias gastando menos dinero».**
 
 ---
 
 ## 🚀 Estado del proyecto
 
-**En desarrollo – Data Analyst Bootcamp**
+**Finalizado – Data Analyst Bootcamp**
 
 Este proyecto forma parte de nuestro aprendizaje en análisis de datos, aplicando técnicas de exploración, limpieza, visualización e interpretación de datos para responder preguntas de negocio relacionadas con el turismo.
