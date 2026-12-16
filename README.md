@@ -88,33 +88,38 @@ El dataset contiene información turística de 50 ciudades pertenecientes a 26 p
 
 ## 🔍 Nuestro análisis
 
-### Gráfico 1 — Matplotlib: Comparación de visitantes por destino
+### Gráfico 1 — Matplotlib: Comparacion diez paises mas costosos para visitar
 
 **¿Qué representa?**
 
-Compara el número total de visitantes de las distintas ciudades turísticas.
+Tomando una media de los datos analizados se encontraron los paises que representa un costo mayor para los turistas, esta dato
+abarca hospedaje, comida y el ingreso a alguna atracción.
 
 **¿Por qué hemos elegido este gráfico?**
 
-El gráfico de barras permite comparar fácilmente los destinos y ordenar las ciudades según su volumen de visitantes.
+Este grafico horizontal se escoge debido a que parte de nuestro objetivo con este ejercicio es orientar a los turistas sobre que destino o ciudad le podria demandar una inversión superior a la hora de planificar sus vacaciones, dada la facilidad que ofrece de comparar los datos nos parece acorde a la información.
 
 **¿Qué observamos?**
 
-[Completar después de realizar el análisis: identificar las ciudades con mayor y menor número de visitantes.]
+Se observa que las 10 ciudades mas costosas de Europa son: Zurich, Ginebra, Londres, Oslo, Paris, Copenhague, Reikiavik, Venecia, Amsterdam y Estocolmo.
+Como dato curioso encontramos que aunque las ciudades mas costosas de visitar son reconocidas popularmente, sin embargo Reikiavik no
+se encontraba en el radar y registra en nuestros datos como la séptima mas costosa por encima de Venecia y Amsterdan
 
-### Gráfico 2 — Matplotlib: Evolución del turismo
+### Gráfico 2 — Matplotlib: Comparacion diez paises mas econimicos para visitar
 
 **¿Qué representa?**
 
-Muestra cómo ha evolucionado el número de visitantes en las ciudades seleccionadas durante el periodo 2022–2025.
+Las ciudades aparecen ordenadas de menor a mayor coste, permitiendo identificar los destinos turísticos más económicos y comparar las diferencias de precios entre ellos para el periodo 2022–2025.
 
 **¿Por qué hemos elegido este gráfico?**
 
-El gráfico de líneas permite visualizar tendencias, crecimiento y posibles cambios en el comportamiento turístico a lo largo del tiempo.
+Su formato horizontal facilita la lectura de los nombres de las ciudades y la comparación de los costes, permitiendo observar que Sarajevo es el destino más económico, mientras que Zagreb presenta el coste más elevado dentro de esta selección, comparando sus costes medios durante los cuatro años analizados
 
 **¿Qué observamos?**
 
-[Completar después del análisis: identificar las ciudades que presentan mayor crecimiento o disminución turística.]
+Observamos que las ciudades más económicas para visitar se concentran principalmente en Europa Central, Oriental y los Balcanes. Sarajevo presenta el coste medio más bajo, seguida de Sofía y Bucarest. Por el contrario, Zagreb, Estambul y Varsovia muestran costes relativamente superiores dentro de este grupo.
+
+Esto indica que los destinos de Europa Central y Oriental pueden ofrecer alternativas turísticas más económicas en comparación con otras regiones mas populares de Europa.
 
 ### Gráfico 3 — ¿Los países que reciben más visitantes internacionales también generan un mayor gasto turístico?
 
