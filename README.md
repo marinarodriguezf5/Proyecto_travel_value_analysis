@@ -135,7 +135,7 @@ El heatmap facilita la identificación de correlaciones positivas y negativas en
 
 **¿Qué observamos?**
 
-[seaborn.png]
+![Gráfico_Turistas_Gastos](seaborn.png)
 
 ---
 
