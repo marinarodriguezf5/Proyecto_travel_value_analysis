@@ -187,26 +187,6 @@ Para mejorar el análisis sería interesante incorporar:
 
 **«No se trata de viajar al destino más barato, sino de descubrir dónde podemos disfrutar más experiencias gastando menos dinero».**
 
----
-
-## 📂 Estructura del repositorio
-
-```text
-travel-value-analysis/
-│
-├── data/
-│   └── dataset_turismo_200_registros_anuales_50_ciudades.csv
-│
-├── notebooks/
-│   └── turismo_analisis.ipynb
-│
-├── images/
-│   ├── visitantes_por_ciudad.png
-│   ├── evolucion_turismo.png
-│   └── matriz_correlacion.png
-│
-└── README.md
-```
 
 ---
 
