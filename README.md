@@ -135,7 +135,7 @@ El heatmap facilita la identificación de correlaciones positivas y negativas en
 
 **¿Qué observamos?**
 
-[Completar después del análisis: identificar las variables con mayor correlación y explicar qué significan los resultados.]
+[seaborn.png]
 
 ---
 
