@@ -172,12 +172,10 @@ Esta sección recogerá los principales resultados obtenidos durante el análisi
 
 Queremos identificar:
 
-1. Los destinos con mayor volumen de visitantes.
-2. Las ciudades con mayores ingresos turísticos.
-3. Los destinos con precios de alojamiento más económicos.
-4. Las ciudades donde el gasto diario es menor.
-5. Las posibles relaciones entre popularidad turística y precios.
-6. Los destinos con mejor relación entre coste y experiencia turística.
+1. Los destinos con mayor volumen de visitantes:  Londres, Paris , Roma, Estambul, Madrid, Barcelona, Praga, Berlin, Budapest, Milan 
+2. Las ciudades con mayores ingresos turísticos:Londres, Paris, Barcelona, Roma, Madrid, Amsterdam, Venecia, Niza, Lisboa, Milan.
+3. Las ciudades donde el gasto diario es menor: Sarajevo, Sofia, Bucarest, Belgrado, Cracovia, Tesalonica, Budapest, Varsovia, Estambul y Zhagreb.
+4. Los destinos con mejor relación entre coste y experiencia turística: No se puede analizar por que faltan datos datos de experiencia turistica.
 
 **Conclusión del análisis:**
 
