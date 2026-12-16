@@ -162,7 +162,7 @@ Compara **Madrid** y **Barcelona** lado a lado entre `2022` y `2025` en dos mét
 2. **El volumen de visitantes cambia con el tiempo y Madrid supera a Barcelona en `2025`.** Barcelona empieza por delante en `2022` (`1,10 M` frente a `1,00 M`), se mantienen muy parejas en `2023–2024`, y en `2025` Madrid registra `1,56 M` de visitantes totales frente a los `1,43 M` de Barcelona.
 3. **Más visitantes no significa automáticamente más ingresos turísticos.** Incluso cuando Madrid recibe más visitantes totales en `2025`, Barcelona sigue obteniendo mayores ingresos turísticos estimados (`1.160,4 M €` frente a `1.018,4 M €`)[cite: 2].
 
-![Madrid vs. Barcelona visitantes totales e ingresos turísticos estimados](grafico_4.jpg)
+![Madrid vs. Barcelona visitantes totales e ingresos turísticos estimados](grafico_4.png)
 
 ## 💡 Nuestros descubrimientos
 
