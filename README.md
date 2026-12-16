@@ -2,9 +2,9 @@
 
 ## 📌 Nuestra historia de datos
 
-**Equipo:** [Nombre del equipo]
+**Equipo:** Travel
 
-**Tema:** Análisis de turismo, precios y características de destinos turísticos.
+**Tema:** Análisis de turismo, precios y características de destinos turísticos Europeos.
 
 **Reto:** Analizar las diferencias de precios, volumen turístico y características de distintos destinos para descubrir cuáles ofrecen una mejor relación entre coste y experiencia turística.
 
