@@ -158,30 +158,6 @@ Queremos identificar:
 
 ---
 
-## ⚠️ Limitaciones
-
-Es importante tener en cuenta las siguientes limitaciones:
-
-- Los datos son simulados y no representan estadísticas oficiales.
-- Los precios son valores estimados y pueden variar según temporada, disponibilidad y tipo de alojamiento.
-- No se incluyen diferencias entre temporadas altas y bajas de manera independiente.
-- No se consideran factores como vuelos, visados, seguridad o transporte hasta el destino.
-- Los ingresos turísticos son estimaciones y no deben interpretarse como cifras oficiales.
-- La correlación entre variables no implica necesariamente causalidad.
-- No podemos afirmar que un destino sea objetivamente mejor que otro basándonos únicamente en estos indicadores.
-
-### ¿Qué información nos falta?
-
-Para mejorar el análisis sería interesante incorporar:
-
-- Datos oficiales de turismo por ciudad.
-- Precios reales de alojamiento para fechas comparables.
-- Coste de vuelos desde una misma ciudad de origen.
-- Índices de seguridad turística.
-- Valoraciones y satisfacción de los viajeros.
-- Coste total de una estancia para una persona o pareja.
-
----
 
 ## 📖 Nuestra historia en una frase
 
