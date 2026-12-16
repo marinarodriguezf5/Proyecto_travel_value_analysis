@@ -100,6 +100,7 @@ abarca hospedaje, comida y el ingreso a alguna atracción.
 Este grafico horizontal se escoge debido a que parte de nuestro objetivo con este ejercicio es orientar a los turistas sobre que destino o ciudad le podria demandar una inversión superior a la hora de planificar sus vacaciones, dada la facilidad que ofrece de comparar los datos nos parece acorde a la información.
 
 **¿Qué observamos?**
+<img width="843" height="397" alt="image" src="https://github.com/user-attachments/assets/fccd89cb-8443-4528-bd09-e33e20fd33f9" />
 
 Se observa que las 10 ciudades mas costosas de Europa son: Zurich, Ginebra, Londres, Oslo, Paris, Copenhague, Reikiavik, Venecia, Amsterdam y Estocolmo.
 Como dato curioso encontramos que aunque las ciudades mas costosas de visitar son reconocidas popularmente, sin embargo Reikiavik no
@@ -116,6 +117,7 @@ Las ciudades aparecen ordenadas de menor a mayor coste, permitiendo identificar 
 Su formato horizontal facilita la lectura de los nombres de las ciudades y la comparación de los costes, permitiendo observar que Sarajevo es el destino más económico, mientras que Zagreb presenta el coste más elevado dentro de esta selección, comparando sus costes medios durante los cuatro años analizados
 
 **¿Qué observamos?**
+<img width="842" height="372" alt="image" src="https://github.com/user-attachments/assets/325266dc-8eb8-49c8-a205-8966e881e74a" />
 
 Observamos que las ciudades más económicas para visitar se concentran principalmente en Europa Central, Oriental y los Balcanes. Sarajevo presenta el coste medio más bajo, seguida de Sofía y Bucarest. Por el contrario, Zagreb, Estambul y Varsovia muestran costes relativamente superiores dentro de este grupo.
 
