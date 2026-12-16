@@ -116,24 +116,27 @@ El gráfico de líneas permite visualizar tendencias, crecimiento y posibles cam
 
 [Completar después del análisis: identificar las ciudades que presentan mayor crecimiento o disminución turística.]
 
-### Gráfico 3 — Seaborn: Matriz de correlación (Heatmap)
+### Gráfico 3 — ¿Los países que reciben más visitantes internacionales también generan un mayor gasto turístico?
 
 **¿Qué representa?**
 
-Visualiza las relaciones entre diferentes variables del dataset:
+Nos permite analizar si existe una relación entre la cantidad de turistas internacionales que recibe un país y el gasto turístico que genera.
 
-- Número de visitantes.
-- Ingresos turísticos.
-- Precio del alojamiento.
-- Ocupación hotelera.
-- Gasto diario.
-- Duración de las estancias.
+**¿Cómo se interpreta?**
 
-**¿Por qué hemos elegido este gráfico?**
-
-El heatmap facilita la identificación de correlaciones positivas y negativas entre indicadores, permitiendo detectar posibles patrones relacionados con el turismo y los precios.
+- Puntos en la parte superior derecha: muchos visitantes y alto gasto turístico.
+- Puntos en la parte inferior izquierda: menos visitantes y menor gasto.
+- Puntos en la parte superior izquierda: menos visitantes, pero un gasto turístico elevado.
+- Puntos en la parte inferior derecha: muchos visitantes, pero un gasto turístico relativamente bajo.
 
 **¿Qué observamos?**
+1. Recibir más turistas no siempre significa generar más gasto.
+
+Se observan países con una cantidad relativamente elevada de visitantes, pero con un gasto turístico moderado. Por tanto, el volumen de turistas no explica por sí solo el gasto generado.
+
+2. Existen destinos que generan un gasto elevado con menos visitantes.
+
+Algunos puntos aparecen en la zona superior izquierda. Esto indica que determinados destinos pueden generar un gasto turístico importante sin necesitar recibir tantos visitantes como otros.
 
 ![Gráfico_Turistas_Gastos](seaborn.png)
 
